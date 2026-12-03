@@ -33,7 +33,7 @@
   "cargo": "Ministério da Saúde abre processo seletivo com 759 vagas e salários de até R$ 10,3 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-14",
-  "h": "35ed8de6ab",
+  "h": "22abacffef",
   "id": "auto-934a7467",
   "ini": "2026-11-12",
   "link": "https://concursosnobrasil.com/concursos/2026/11/12/ministerio-da-saude-abre-processo-seletivo-com-300-vagas-e-salarios-de-ate-r-103-mil/",
@@ -60,7 +60,7 @@
   "cargo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-17",
-  "h": "0ee64c88e3",
+  "h": "5968b874ad",
   "id": "auto-8b883393",
   "ini": "2026-11-23",
   "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/",
@@ -76,7 +76,7 @@
   "salN": 14972.56,
   "taxa": "R$ 120,00",
   "titulo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
-  "vagas": "13 vagas"
+  "vagas": "75 vagas"
  },
  "https://concursosnobrasil.com/concursos/2026/11/18/concurso-anpd-com-50-vagas-e-salario-de-r-177-mil-sera-organizado-pelo-cebraspe/": {
   "ignorado": true,
@@ -92,7 +92,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "85097840e8",
+  "h": "2cb93da220",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -148,7 +148,7 @@
   "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-01-11",
-  "h": "1553d56aa6",
+  "h": "c1465df665",
   "id": "auto-04deef32",
   "ini": "2026-12-02",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -176,7 +176,7 @@
   "auto": true,
   "cargo": "IGESDF (DF) divulga quatro editais de processo seletivo",
   "esfera": "Distrito Federal",
-  "h": "fc4f147421",
+  "h": "3f1af8f234",
   "id": "auto-1f85d7ee",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/igesdf-df-divulga-quatro-editais-de-processo-seletivo/",
   "linkTxt": "Matéria com detalhes do edital",
@@ -189,6 +189,26 @@
   "sal": "R$ 5.886,92",
   "salN": 5886.92,
   "titulo": "IGESDF (DF) divulga quatro editais de processo seletivo",
-  "vagas": "1.000 vagas"
+  "vagas": "170 vagas"
+ },
+ "https://concursosnobrasil.com/concursos/df/2026/12/02/concurso-agu-unificado-esta-previsto-para-provimento-de-170-vagas/": {
+  "area": [
+   "Jurídica"
+  ],
+  "auto": true,
+  "cargo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
+  "esfera": "Distrito Federal",
+  "fim": "2026-12-01",
+  "h": "8dae5dd09d",
+  "id": "auto-02d50052",
+  "link": "https://concursosnobrasil.com/concursos/df/2026/12/02/concurso-agu-unificado-esta-previsto-para-provimento-de-170-vagas/",
+  "linkTxt": "Matéria com detalhes do edital",
+  "nivel": [
+   "superior"
+  ],
+  "org": "AGU Unificado está previsto para provimento de 170 vagas",
+  "publicado": "2026-12-02",
+  "titulo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
+  "vagas": "170 vagas"
  }
 }
