@@ -1,8 +1,4 @@
 {
- "https://concursosnobrasil.com/concursos/2026/08/05/ministerio-da-saude-define-banca-organizadora-de-proximo-seletivo/": {
-  "ignorado": true,
-  "publicado": "2026-08-05"
- },
  "https://concursosnobrasil.com/concursos/2026/09/29/ibge-prepara-selecao-com-ate-27-330-novas-vagas-para-recenseador/": {
   "ignorado": true,
   "publicado": "2026-09-29"
@@ -33,7 +29,7 @@
   "cargo": "Ministério da Saúde abre processo seletivo com 759 vagas e salários de até R$ 10,3 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-14",
-  "h": "22abacffef",
+  "h": "a1e0526875",
   "id": "auto-934a7467",
   "ini": "2026-11-12",
   "link": "https://concursosnobrasil.com/concursos/2026/11/12/ministerio-da-saude-abre-processo-seletivo-com-300-vagas-e-salarios-de-ate-r-103-mil/",
@@ -60,7 +56,7 @@
   "cargo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-17",
-  "h": "5968b874ad",
+  "h": "55a1abf024",
   "id": "auto-8b883393",
   "ini": "2026-11-23",
   "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/",
@@ -76,7 +72,7 @@
   "salN": 14972.56,
   "taxa": "R$ 120,00",
   "titulo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
-  "vagas": "75 vagas"
+  "vagas": "120 vagas"
  },
  "https://concursosnobrasil.com/concursos/2026/11/18/concurso-anpd-com-50-vagas-e-salario-de-r-177-mil-sera-organizado-pelo-cebraspe/": {
   "ignorado": true,
@@ -92,7 +88,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "2cb93da220",
+  "h": "04cdb819f0",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -107,6 +103,14 @@
   "taxa": "R$ 100,00",
   "titulo": "Concurso COFEN: edital e inscrição",
   "vagas": "05 vagas"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/04/concurso-prf-quadro-de-policiais-tera-1-000-novos-cargos/": {
+  "ignorado": true,
+  "publicado": "2026-12-04"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/04/concurso-receita-federal-com-146-vagas-edital-em-breve/": {
+  "ignorado": true,
+  "publicado": "2026-12-04"
  },
  "https://concursosnobrasil.com/concursos/df/2026/11/10/ancine-abre-cadastro-reserva-para-estagio-de-nivel-superior/": {
   "ignorado": true,

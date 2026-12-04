@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-03T10:47:46+00:00",
+ "atualizado": "2026-12-04T17:30:42+00:00",
  "coleta": {
-  "quando": "2026-12-03T10:47:46+00:00",
+  "quando": "2026-12-04T17:30:42+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 3
+  "novos": 2
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "2cb93da220",
+   "h": "04cdb819f0",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -710,24 +710,24 @@
    "vagas": "1.000 vagas"
   },
   {
-   "id": "auto-02d50052",
-   "auto": true,
-   "titulo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
-   "org": "AGU Unificado está previsto para provimento de 170 vagas",
-   "cargo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
-   "esfera": "Distrito Federal",
-   "nivel": [
-    "superior"
-   ],
    "area": [
     "Jurídica"
    ],
+   "auto": true,
+   "cargo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
+   "esfera": "Distrito Federal",
    "fim": "2026-12-01",
-   "vagas": "170 vagas",
+   "h": "8dae5dd09d",
+   "id": "auto-02d50052",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/02/concurso-agu-unificado-esta-previsto-para-provimento-de-170-vagas/",
    "linkTxt": "Matéria com detalhes do edital",
+   "nivel": [
+    "superior"
+   ],
+   "org": "AGU Unificado está previsto para provimento de 170 vagas",
    "publicado": "2026-12-02",
-   "h": "8dae5dd09d"
+   "titulo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
+   "vagas": "170 vagas"
   }
  ],
  "historico": [
