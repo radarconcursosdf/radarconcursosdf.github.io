@@ -29,7 +29,7 @@
   "cargo": "Ministério da Saúde abre processo seletivo com 759 vagas e salários de até R$ 10,3 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-14",
-  "h": "f44e9ae80d",
+  "h": "db42614ad8",
   "id": "auto-934a7467",
   "ini": "2026-11-12",
   "link": "https://concursosnobrasil.com/concursos/2026/11/12/ministerio-da-saude-abre-processo-seletivo-com-300-vagas-e-salarios-de-ate-r-103-mil/",
@@ -56,7 +56,7 @@
   "cargo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-17",
-  "h": "2998b2e90e",
+  "h": "4d074d7ed1",
   "id": "auto-8b883393",
   "ini": "2026-11-23",
   "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/",
@@ -72,7 +72,7 @@
   "salN": 14972.56,
   "taxa": "R$ 120,00",
   "titulo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
-  "vagas": "82 vagas"
+  "vagas": "32 vagas"
  },
  "https://concursosnobrasil.com/concursos/2026/11/18/concurso-anpd-com-50-vagas-e-salario-de-r-177-mil-sera-organizado-pelo-cebraspe/": {
   "ignorado": true,
@@ -88,7 +88,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "64501894e2",
+  "h": "3ec4370eba",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -111,6 +111,14 @@
  "https://concursosnobrasil.com/concursos/2026/12/04/concurso-receita-federal-com-146-vagas-edital-em-breve/": {
   "ignorado": true,
   "publicado": "2026-12-04"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/11/anater-anuncia-novo-processo-seletivo-banca-contratada/": {
+  "ignorado": true,
+  "publicado": "2026-12-11"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/11/processo-seletivo-marinha-smv-para-pracas-edital-com-678-vagas/": {
+  "ignorado": true,
+  "publicado": "2026-12-11"
  },
  "https://concursosnobrasil.com/concursos/df/2026/11/10/ancine-abre-cadastro-reserva-para-estagio-de-nivel-superior/": {
   "ignorado": true,
@@ -152,7 +160,7 @@
   "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-01-11",
-  "h": "bc1b4e9847",
+  "h": "6b3bad27cd",
   "id": "auto-04deef32",
   "ini": "2026-12-02",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -180,7 +188,7 @@
   "auto": true,
   "cargo": "IGESDF (DF) divulga quatro editais de processo seletivo",
   "esfera": "Distrito Federal",
-  "h": "ee45cd8cea",
+  "h": "8233235153",
   "id": "auto-1f85d7ee",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/igesdf-df-divulga-quatro-editais-de-processo-seletivo/",
   "linkTxt": "Matéria com detalhes do edital",
@@ -193,7 +201,7 @@
   "sal": "R$ 5.886,92",
   "salN": 5886.92,
   "titulo": "IGESDF (DF) divulga quatro editais de processo seletivo",
-  "vagas": "146 vagas"
+  "vagas": "678 vagas"
  },
  "https://concursosnobrasil.com/concursos/df/2026/12/02/concurso-agu-unificado-esta-previsto-para-provimento-de-170-vagas/": {
   "area": [
