@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-14T00:16:53+00:00",
+ "atualizado": "2026-12-15T05:49:00+00:00",
  "coleta": {
-  "quando": "2026-12-14T00:16:53+00:00",
+  "quando": "2026-12-15T05:49:00+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 2
+  "novos": 3
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "3ec4370eba",
+   "h": "33b3edf004",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -690,7 +690,7 @@
    "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-01-11",
-   "h": "6b3bad27cd",
+   "h": "660c1d4fd9",
    "id": "auto-04deef32",
    "ini": "2026-12-02",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -833,6 +833,22 @@
    "sal": "R$ 4,2 mil",
    "nota": "Exigia ensino médio.",
    "link": "https://concursosnobrasil.com/concurso/concurso-pcdf/"
+  },
+  {
+   "id": "ms-saude",
+   "k": [
+    "ministerio da saude"
+   ],
+   "org": "Ministério da Saúde · Processo Seletivo (Edital nº 1)",
+   "ano": 2026,
+   "cargo": "Analistas, gestor e técnico administrativo (contratação temporária)",
+   "banca": "Instituto Avalia",
+   "vagas": "759 (300 imediatas + 459 cadastro reserva)",
+   "sal": "R$ 4.740,51 a R$ 10.354,29 + auxílios",
+   "ini": "2026-11-12",
+   "fim": "2026-12-14",
+   "prova": "17/01/2027",
+   "link": "https://concursosnobrasil.com/concursos/2026/11/12/ministerio-da-saude-abre-processo-seletivo-com-300-vagas-e-salarios-de-ate-r-103-mil/"
   },
   {
    "id": "auto-aa711079",

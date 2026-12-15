@@ -56,7 +56,7 @@
   "cargo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
   "esfera": "Nacional, com vagas em Brasília",
   "fim": "2026-12-17",
-  "h": "4d074d7ed1",
+  "h": "05d68fb25b",
   "id": "auto-8b883393",
   "ini": "2026-11-23",
   "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/",
@@ -72,7 +72,7 @@
   "salN": 14972.56,
   "taxa": "R$ 120,00",
   "titulo": "Rede SARAH lança dois seletivos com salários de até R$ 14,9 mil",
-  "vagas": "32 vagas"
+  "vagas": "37 vagas"
  },
  "https://concursosnobrasil.com/concursos/2026/11/18/concurso-anpd-com-50-vagas-e-salario-de-r-177-mil-sera-organizado-pelo-cebraspe/": {
   "ignorado": true,
@@ -88,7 +88,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "3ec4370eba",
+  "h": "33b3edf004",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -160,7 +160,7 @@
   "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-01-11",
-  "h": "6b3bad27cd",
+  "h": "660c1d4fd9",
   "id": "auto-04deef32",
   "ini": "2026-12-02",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -188,7 +188,7 @@
   "auto": true,
   "cargo": "IGESDF (DF) divulga quatro editais de processo seletivo",
   "esfera": "Distrito Federal",
-  "h": "8233235153",
+  "h": "2d4fca1136",
   "id": "auto-1f85d7ee",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/igesdf-df-divulga-quatro-editais-de-processo-seletivo/",
   "linkTxt": "Matéria com detalhes do edital",
@@ -222,5 +222,30 @@
   "publicado": "2026-12-02",
   "titulo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
   "vagas": "170 vagas"
+ },
+ "https://concursosnobrasil.com/concursos/df/2026/12/14/igesdf-df-abre-inscricoes-em-processo-seletivo/": {
+  "area": [
+   "Saúde",
+   "Contabilidade",
+   "Engenharia e transporte"
+  ],
+  "auto": true,
+  "cargo": "IGESDF (DF) abre inscrições em processo seletivo",
+  "esfera": "Distrito Federal",
+  "h": "a99edc95dc",
+  "id": "auto-62f24e87",
+  "link": "https://concursosnobrasil.com/concursos/df/2026/12/14/igesdf-df-abre-inscricoes-em-processo-seletivo/",
+  "linkTxt": "Matéria com detalhes do edital",
+  "nivel": [
+   "superior"
+  ],
+  "org": "IGESDF",
+  "prova": "04/01/2027",
+  "provaData": "2027-01-04",
+  "publicado": "2026-12-14",
+  "sal": "R$ 1.644,41",
+  "salN": 1644.41,
+  "titulo": "IGESDF (DF) abre inscrições em processo seletivo",
+  "vagas": "678 vagas"
  }
 }
