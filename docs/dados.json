@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-16T03:59:15+00:00",
+ "atualizado": "2026-12-16T19:12:56+00:00",
  "coleta": {
-  "quando": "2026-12-16T03:59:15+00:00",
+  "quando": "2026-12-16T19:12:56+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "02e2ea52fc",
+   "h": "6536317463",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -690,7 +690,7 @@
    "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-01-11",
-   "h": "53fe04721a",
+   "h": "c27a4bf743",
    "id": "auto-04deef32",
    "ini": "2026-12-02",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -730,30 +730,66 @@
    "vagas": "170 vagas"
   },
   {
-   "id": "auto-5c21d347",
-   "auto": true,
-   "titulo": "IGESDF publica três editais de processo seletivo",
-   "org": "IGESDF",
-   "cargo": "IGESDF publica três editais de processo seletivo",
-   "esfera": "Distrito Federal",
-   "nivel": [
-    "medio",
-    "superior"
-   ],
    "area": [
     "Saúde",
     "Educação",
     "Engenharia e transporte"
    ],
-   "ini": "2026-12-15",
+   "auto": true,
+   "cargo": "IGESDF publica três editais de processo seletivo",
+   "esfera": "Distrito Federal",
    "fim": "2026-12-24",
-   "vagas": "678 vagas",
-   "sal": "R$ 1.621,00",
-   "salN": 1621.0,
+   "h": "6161cb4222",
+   "id": "auto-5c21d347",
+   "ini": "2026-12-15",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/",
    "linkTxt": "Matéria com detalhes do edital",
+   "nivel": [
+    "medio",
+    "superior"
+   ],
+   "org": "IGESDF",
    "publicado": "2026-12-15",
-   "h": "f3f647c2f5"
+   "sal": "R$ 1.621,00",
+   "salN": 1621.0,
+   "titulo": "IGESDF publica três editais de processo seletivo",
+   "vagas": "2.379 vagas",
+   "mudancas": [
+    {
+     "campo": "vagas",
+     "de": "678 vagas",
+     "para": "2.379 vagas",
+     "em": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "auto-3eb30859",
+   "auto": true,
+   "titulo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
+   "org": "SES DF: Secretaria",
+   "cargo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
+   "esfera": "Distrito Federal",
+   "nivel": [
+    "superior"
+   ],
+   "area": [
+    "Saúde",
+    "Jurídica"
+   ],
+   "banca": "Cebraspe",
+   "ini": "2027-02-17",
+   "fim": "2027-03-09",
+   "prova": "02/05/2027 (data provável)",
+   "provaData": "2027-05-02",
+   "vagas": "322 vagas",
+   "sal": "R$ 4.191,37",
+   "salN": 4191.37,
+   "taxa": "R$ 108,00",
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas/",
+   "linkTxt": "Matéria com detalhes do edital",
+   "publicado": "2026-12-16",
+   "h": "be163c11b6"
   }
  ],
  "historico": [
