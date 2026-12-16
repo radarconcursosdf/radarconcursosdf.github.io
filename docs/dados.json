@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-15T05:49:00+00:00",
+ "atualizado": "2026-12-16T03:59:15+00:00",
  "coleta": {
-  "quando": "2026-12-15T05:49:00+00:00",
+  "quando": "2026-12-16T03:59:15+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "33b3edf004",
+   "h": "02e2ea52fc",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -690,7 +690,7 @@
    "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-01-11",
-   "h": "660c1d4fd9",
+   "h": "53fe04721a",
    "id": "auto-04deef32",
    "ini": "2026-12-02",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -728,6 +728,32 @@
    "publicado": "2026-12-02",
    "titulo": "Concurso AGU Unificado está previsto para provimento de 170 vagas",
    "vagas": "170 vagas"
+  },
+  {
+   "id": "auto-5c21d347",
+   "auto": true,
+   "titulo": "IGESDF publica três editais de processo seletivo",
+   "org": "IGESDF",
+   "cargo": "IGESDF publica três editais de processo seletivo",
+   "esfera": "Distrito Federal",
+   "nivel": [
+    "medio",
+    "superior"
+   ],
+   "area": [
+    "Saúde",
+    "Educação",
+    "Engenharia e transporte"
+   ],
+   "ini": "2026-12-15",
+   "fim": "2026-12-24",
+   "vagas": "678 vagas",
+   "sal": "R$ 1.621,00",
+   "salN": 1621.0,
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/",
+   "linkTxt": "Matéria com detalhes do edital",
+   "publicado": "2026-12-15",
+   "h": "f3f647c2f5"
   }
  ],
  "historico": [
