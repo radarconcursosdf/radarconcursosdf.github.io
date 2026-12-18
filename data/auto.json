@@ -88,7 +88,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "f4ed7e3df0",
+  "h": "d8b5bb01a5",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -119,6 +119,14 @@
  "https://concursosnobrasil.com/concursos/2026/12/11/processo-seletivo-marinha-smv-para-pracas-edital-com-678-vagas/": {
   "ignorado": true,
   "publicado": "2026-12-11"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/18/concurso-marinha-saiu-edital-com-1-000-vagas/": {
+  "ignorado": true,
+  "publicado": "2026-12-18"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/18/concurso-receita-federal-edital-publicado-com-146-vagas/": {
+  "ignorado": true,
+  "publicado": "2026-12-18"
  },
  "https://concursosnobrasil.com/concursos/df/2026/11/10/ancine-abre-cadastro-reserva-para-estagio-de-nivel-superior/": {
   "ignorado": true,
@@ -160,7 +168,7 @@
   "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-01-11",
-  "h": "c27a4bf743",
+  "h": "e522eeb422",
   "id": "auto-04deef32",
   "ini": "2026-12-02",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -188,7 +196,7 @@
   "auto": true,
   "cargo": "IGESDF (DF) divulga quatro editais de processo seletivo",
   "esfera": "Distrito Federal",
-  "h": "cd196080a6",
+  "h": "c87d5a9e4f",
   "id": "auto-1f85d7ee",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/igesdf-df-divulga-quatro-editais-de-processo-seletivo/",
   "linkTxt": "Matéria com detalhes do edital",
@@ -201,7 +209,7 @@
   "sal": "R$ 5.886,92",
   "salN": 5886.92,
   "titulo": "IGESDF (DF) divulga quatro editais de processo seletivo",
-  "vagas": "2.379 vagas"
+  "vagas": "500 vagas"
  },
  "https://concursosnobrasil.com/concursos/df/2026/12/02/concurso-agu-unificado-esta-previsto-para-provimento-de-170-vagas/": {
   "area": [
@@ -232,7 +240,7 @@
   "auto": true,
   "cargo": "IGESDF (DF) abre inscrições em processo seletivo",
   "esfera": "Distrito Federal",
-  "h": "b0c3c04fc7",
+  "h": "d0e8d83839",
   "id": "auto-62f24e87",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/14/igesdf-df-abre-inscricoes-em-processo-seletivo/",
   "linkTxt": "Matéria com detalhes do edital",
@@ -246,7 +254,7 @@
   "sal": "R$ 1.644,41",
   "salN": 1644.41,
   "titulo": "IGESDF (DF) abre inscrições em processo seletivo",
-  "vagas": "2.379 vagas"
+  "vagas": "500 vagas"
  },
  "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/": {
   "area": [
@@ -258,7 +266,7 @@
   "cargo": "IGESDF publica três editais de processo seletivo",
   "esfera": "Distrito Federal",
   "fim": "2026-12-24",
-  "h": "6161cb4222",
+  "h": "309e028957",
   "id": "auto-5c21d347",
   "ini": "2026-12-15",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/",
@@ -272,7 +280,7 @@
   "sal": "R$ 1.621,00",
   "salN": 1621.0,
   "titulo": "IGESDF publica três editais de processo seletivo",
-  "vagas": "2.379 vagas"
+  "vagas": "500 vagas"
  },
  "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas/": {
   "area": [
@@ -284,7 +292,7 @@
   "cargo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-03-09",
-  "h": "54ee442710",
+  "h": "720f7a324b",
   "id": "auto-3eb30859",
   "ini": "2027-02-17",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas/",
@@ -301,5 +309,29 @@
   "taxa": "R$ 108,00",
   "titulo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
   "vagas": "322 vagas"
+ },
+ "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/": {
+  "area": [
+   "Saúde"
+  ],
+  "auto": true,
+  "cargo": "AgSUS divulga processo seletivo com 500 vagas + CR",
+  "esfera": "Distrito Federal",
+  "fim": "2027-01-04",
+  "h": "ce117dad22",
+  "id": "auto-be9f95b6",
+  "ini": "2026-12-15",
+  "link": "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/",
+  "linkTxt": "Matéria com detalhes do edital",
+  "nivel": [
+   "superior"
+  ],
+  "org": "AgSUS",
+  "publicado": "2026-12-18",
+  "sal": "R$ 17.269,66",
+  "salN": 17269.66,
+  "taxa": "R$ 350,00",
+  "titulo": "AgSUS divulga processo seletivo com 500 vagas + CR",
+  "vagas": "500 vagas"
  }
 }

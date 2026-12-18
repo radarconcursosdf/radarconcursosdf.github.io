@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-17T15:28:13+00:00",
+ "atualizado": "2026-12-18T15:28:57+00:00",
  "coleta": {
-  "quando": "2026-12-17T15:28:13+00:00",
+  "quando": "2026-12-18T15:28:57+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 2
+  "novos": 3
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "f4ed7e3df0",
+   "h": "d8b5bb01a5",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -624,27 +624,7 @@
    "salN": 18950.52,
    "taxa": "R$ 100,00",
    "titulo": "Concurso COFEN: edital e inscrição",
-   "vagas": "05 vagas",
-   "mudancas": [
-    {
-     "campo": "ini",
-     "de": null,
-     "em": "2026-11-26",
-     "para": "2026-11-26"
-    },
-    {
-     "campo": "vagas",
-     "de": "31 vagas",
-     "em": "2026-11-26",
-     "para": "05 vagas"
-    },
-    {
-     "campo": "sal",
-     "de": null,
-     "em": "2026-11-26",
-     "para": "R$ 18.950,52"
-    }
-   ]
+   "vagas": "05 vagas"
   },
   {
    "area": [
@@ -690,7 +670,7 @@
    "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-01-11",
-   "h": "c27a4bf743",
+   "h": "e522eeb422",
    "id": "auto-04deef32",
    "ini": "2026-12-02",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -739,7 +719,7 @@
    "cargo": "IGESDF publica três editais de processo seletivo",
    "esfera": "Distrito Federal",
    "fim": "2026-12-24",
-   "h": "6161cb4222",
+   "h": "309e028957",
    "id": "auto-5c21d347",
    "ini": "2026-12-15",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/",
@@ -753,13 +733,19 @@
    "sal": "R$ 1.621,00",
    "salN": 1621.0,
    "titulo": "IGESDF publica três editais de processo seletivo",
-   "vagas": "2.379 vagas",
+   "vagas": "500 vagas",
    "mudancas": [
     {
      "campo": "vagas",
      "de": "678 vagas",
      "em": "2026-12-16",
      "para": "2.379 vagas"
+    },
+    {
+     "campo": "vagas",
+     "de": "2.379 vagas",
+     "para": "500 vagas",
+     "em": "2026-12-18"
     }
    ]
   },
@@ -773,7 +759,7 @@
    "cargo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-03-09",
-   "h": "54ee442710",
+   "h": "720f7a324b",
    "id": "auto-3eb30859",
    "ini": "2027-02-17",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas/",
@@ -790,6 +776,30 @@
    "taxa": "R$ 108,00",
    "titulo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
    "vagas": "322 vagas"
+  },
+  {
+   "id": "auto-be9f95b6",
+   "auto": true,
+   "titulo": "AgSUS divulga processo seletivo com 500 vagas + CR",
+   "org": "AgSUS",
+   "cargo": "AgSUS divulga processo seletivo com 500 vagas + CR",
+   "esfera": "Distrito Federal",
+   "nivel": [
+    "superior"
+   ],
+   "area": [
+    "Saúde"
+   ],
+   "ini": "2026-12-15",
+   "fim": "2027-01-04",
+   "vagas": "500 vagas",
+   "sal": "R$ 17.269,66",
+   "salN": 17269.66,
+   "taxa": "R$ 350,00",
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/",
+   "linkTxt": "Matéria com detalhes do edital",
+   "publicado": "2026-12-18",
+   "h": "ce117dad22"
   }
  ],
  "historico": [
@@ -895,6 +905,22 @@
    "sal": "R$ 4,2 mil",
    "nota": "Exigia ensino médio.",
    "link": "https://concursosnobrasil.com/concurso/concurso-pcdf/"
+  },
+  {
+   "id": "sarah",
+   "k": [
+    "rede sarah"
+   ],
+   "org": "Rede SARAH · Editais 13 e 14/2026",
+   "ano": 2026,
+   "cargo": "Analista de TI (8 vagas em Brasília) e Estatístico (1 vaga em Brasília)",
+   "banca": "Rede SARAH",
+   "vagas": "13 no total, 9 em Brasília",
+   "sal": "R$ 14.700,93 a R$ 14.972,56",
+   "ini": "2026-11-23",
+   "fim": "2026-12-17",
+   "prova": "31/01/2027 (objetiva e discursiva)",
+   "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/"
   },
   {
    "id": "ms-saude",

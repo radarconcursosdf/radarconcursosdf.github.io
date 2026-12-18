@@ -148,6 +148,18 @@
   "sal": "R$ 4.740,51 a R$ 10.354,29 + auxílios",
   "vagas": "759 (300 imediatas + 459 cadastro reserva)"
  },
+ "sarah": {
+  "banca": "Rede SARAH",
+  "cargo": "Analista de TI (8 vagas em Brasília) e Estatístico (1 vaga em Brasília)",
+  "fim": "2026-12-17",
+  "id": "sarah",
+  "ini": "2026-11-23",
+  "link": "https://concursosnobrasil.com/concursos/2026/11/13/rede-sarah-lanca-dois-seletivos-com-salarios-de-ate-r-149-mil/",
+  "org": "Rede SARAH · Editais 13 e 14/2026",
+  "prova": "31/01/2027 (objetiva e discursiva)",
+  "sal": "R$ 14.700,93 a R$ 14.972,56",
+  "vagas": "13 no total, 9 em Brasília"
+ },
  "sedes": {
   "banca": "Quadrix",
   "cargo": "Técnico e Especialista em Desenvolvimento e Assistência Social",
