@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-18T15:28:57+00:00",
+ "atualizado": "2026-12-19T14:46:54+00:00",
  "coleta": {
-  "quando": "2026-12-18T15:28:57+00:00",
+  "quando": "2026-12-19T14:46:54+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 3
+  "novos": 2
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "d8b5bb01a5",
+   "h": "60f64d8a52",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -744,8 +744,8 @@
     {
      "campo": "vagas",
      "de": "2.379 vagas",
-     "para": "500 vagas",
-     "em": "2026-12-18"
+     "em": "2026-12-18",
+     "para": "500 vagas"
     }
    ]
   },
@@ -778,28 +778,28 @@
    "vagas": "322 vagas"
   },
   {
-   "id": "auto-be9f95b6",
-   "auto": true,
-   "titulo": "AgSUS divulga processo seletivo com 500 vagas + CR",
-   "org": "AgSUS",
-   "cargo": "AgSUS divulga processo seletivo com 500 vagas + CR",
-   "esfera": "Distrito Federal",
-   "nivel": [
-    "superior"
-   ],
    "area": [
     "Saúde"
    ],
-   "ini": "2026-12-15",
+   "auto": true,
+   "cargo": "AgSUS divulga processo seletivo com 500 vagas + CR",
+   "esfera": "Distrito Federal",
    "fim": "2027-01-04",
-   "vagas": "500 vagas",
+   "h": "ce117dad22",
+   "id": "auto-be9f95b6",
+   "ini": "2026-12-15",
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/",
+   "linkTxt": "Matéria com detalhes do edital",
+   "nivel": [
+    "superior"
+   ],
+   "org": "AgSUS",
+   "publicado": "2026-12-18",
    "sal": "R$ 17.269,66",
    "salN": 17269.66,
    "taxa": "R$ 350,00",
-   "link": "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/",
-   "linkTxt": "Matéria com detalhes do edital",
-   "publicado": "2026-12-18",
-   "h": "ce117dad22"
+   "titulo": "AgSUS divulga processo seletivo com 500 vagas + CR",
+   "vagas": "500 vagas"
   }
  ],
  "historico": [
