@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-21T18:20:24+00:00",
+ "atualizado": "2026-12-22T16:17:49+00:00",
  "coleta": {
-  "quando": "2026-12-21T18:20:24+00:00",
+  "quando": "2026-12-22T16:17:49+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 5
+  "novos": 3
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "3ebbe5a79f",
+   "h": "c1222ea2e7",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -625,6 +625,34 @@
    "taxa": "R$ 100,00",
    "titulo": "Concurso COFEN: edital e inscrição",
    "vagas": "05 vagas"
+  },
+  {
+   "area": [
+    "TI",
+    "Jurídica",
+    "Controle e fiscal"
+   ],
+   "auto": true,
+   "banca": "Cebraspe",
+   "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
+   "esfera": "Nacional, com vagas em Brasília",
+   "h": "0b712214fc",
+   "id": "auto-627af7c7",
+   "ini": "2026-12-28",
+   "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
+   "linkTxt": "Matéria com detalhes do edital",
+   "nivel": [
+    "superior"
+   ],
+   "org": "ANPD",
+   "prova": "18/04/2027",
+   "provaData": "2027-04-18",
+   "publicado": "2026-12-21",
+   "sal": "R$ 17.726,42",
+   "salN": 17726.42,
+   "taxa": "R$ 160,00",
+   "titulo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
+   "vagas": "50 vagas"
   },
   {
    "area": [
@@ -670,7 +698,7 @@
    "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-01-11",
-   "h": "4dd8791aaa",
+   "h": "edbd8887b3",
    "id": "auto-04deef32",
    "ini": "2026-12-02",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -719,7 +747,7 @@
    "cargo": "IGESDF publica três editais de processo seletivo",
    "esfera": "Distrito Federal",
    "fim": "2026-12-24",
-   "h": "24df26b084",
+   "h": "22dcaf5461",
    "id": "auto-5c21d347",
    "ini": "2026-12-15",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/",
@@ -733,7 +761,7 @@
    "sal": "R$ 1.621,00",
    "salN": 1621.0,
    "titulo": "IGESDF publica três editais de processo seletivo",
-   "vagas": "723 vagas",
+   "vagas": "10.604 vagas",
    "mudancas": [
     {
      "campo": "vagas",
@@ -750,8 +778,14 @@
     {
      "campo": "vagas",
      "de": "500 vagas",
-     "para": "723 vagas",
-     "em": "2026-12-21"
+     "em": "2026-12-21",
+     "para": "723 vagas"
+    },
+    {
+     "campo": "vagas",
+     "de": "723 vagas",
+     "para": "10.604 vagas",
+     "em": "2026-12-22"
     }
    ]
   },
@@ -765,7 +799,7 @@
    "cargo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
    "esfera": "Distrito Federal",
    "fim": "2027-03-09",
-   "h": "f1b72e7d72",
+   "h": "bec6d98fc2",
    "id": "auto-3eb30859",
    "ini": "2027-02-17",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas/",
@@ -791,7 +825,7 @@
    "cargo": "AgSUS divulga processo seletivo com 500 vagas + CR",
    "esfera": "Distrito Federal",
    "fim": "2027-01-04",
-   "h": "c2f7b75483",
+   "h": "a481c44ad0",
    "id": "auto-be9f95b6",
    "ini": "2026-12-15",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/",
@@ -808,84 +842,92 @@
    "vagas": "500 vagas"
   },
   {
-   "id": "auto-3dd3ff82",
+   "area": [
+    "Engenharia e transporte"
+   ],
    "auto": true,
-   "titulo": "Processo seletivo IGESDF DF: edital e inscrição",
-   "org": "IGESDF DF: edital e inscrição",
-   "cargo": "Processo seletivo IGESDF DF: edital e inscrição",
+   "cargo": "Concurso SEEC DF: órgão publica edital com 723 vagas",
    "esfera": "Distrito Federal",
+   "fim": "2027-02-05",
+   "h": "b97a7a7d81",
+   "id": "auto-4cadb9c7",
+   "ini": "2027-01-14",
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
+   "linkTxt": "Matéria com detalhes do edital",
    "nivel": [
     "superior"
    ],
+   "org": "SEEC DF: órgão",
+   "prova": "25/04/2027 (data provável)",
+   "provaData": "2027-04-25",
+   "publicado": "2026-12-21",
+   "sal": "R$ 11.433,75",
+   "salN": 11433.75,
+   "taxa": "R$ 100,00",
+   "titulo": "Concurso SEEC DF: órgão publica edital com 723 vagas",
+   "vagas": "217 vagas"
+  },
+  {
    "area": [
     "Saúde",
     "Engenharia e transporte"
    ],
-   "ini": "2026-12-21",
+   "auto": true,
+   "cargo": "Processo seletivo IGESDF DF: edital e inscrição",
+   "esfera": "Distrito Federal",
    "fim": "2026-12-30",
-   "prova": "08/01/2027 (data provável)",
-   "provaData": "2027-01-08",
-   "vagas": "723 vagas",
-   "sal": "R$ 13.359,56",
-   "salN": 13359.56,
+   "h": "37b2e58c15",
+   "id": "auto-3dd3ff82",
+   "ini": "2026-12-21",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/21/processo-seletivo-igesdf-df-edital-e-inscricao/",
    "linkTxt": "Matéria com detalhes do edital",
-   "publicado": "2026-12-21",
-   "h": "8ff3c25fe2"
-  },
-  {
-   "id": "auto-4cadb9c7",
-   "auto": true,
-   "titulo": "Concurso SEEC DF: órgão publica edital com 723 vagas",
-   "org": "SEEC DF: órgão",
-   "cargo": "Concurso SEEC DF: órgão publica edital com 723 vagas",
-   "esfera": "Distrito Federal",
    "nivel": [
     "superior"
    ],
-   "area": [
-    "Engenharia e transporte"
-   ],
-   "ini": "2027-01-14",
-   "fim": "2027-02-05",
-   "prova": "25/04/2027 (data provável)",
-   "provaData": "2027-04-25",
-   "vagas": "217 vagas",
-   "sal": "R$ 11.433,75",
-   "salN": 11433.75,
-   "taxa": "R$ 100,00",
-   "link": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
-   "linkTxt": "Matéria com detalhes do edital",
+   "org": "IGESDF DF: edital e inscrição",
+   "prova": "08/01/2027 (data provável)",
+   "provaData": "2027-01-08",
    "publicado": "2026-12-21",
-   "h": "43761a9e9e"
+   "sal": "R$ 13.359,56",
+   "salN": 13359.56,
+   "titulo": "Processo seletivo IGESDF DF: edital e inscrição",
+   "vagas": "10.604 vagas",
+   "mudancas": [
+    {
+     "campo": "vagas",
+     "de": "723 vagas",
+     "para": "10.604 vagas",
+     "em": "2026-12-22"
+    }
+   ]
   },
   {
-   "id": "auto-627af7c7",
+   "id": "auto-065324ba",
    "auto": true,
-   "titulo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
-   "org": "ANPD",
-   "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
-   "esfera": "Nacional, com vagas em Brasília",
+   "titulo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
+   "org": "SEEDF",
+   "cargo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
+   "esfera": "Distrito Federal",
    "nivel": [
     "superior"
    ],
    "area": [
     "TI",
     "Jurídica",
-    "Controle e fiscal"
+    "Contabilidade"
    ],
-   "banca": "Cebraspe",
-   "ini": "2026-12-28",
-   "prova": "18/04/2027",
-   "provaData": "2027-04-18",
-   "vagas": "50 vagas",
-   "sal": "R$ 17.726,42",
-   "salN": 17726.42,
-   "taxa": "R$ 160,00",
-   "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
+   "banca": "Quadrix",
+   "ini": "2027-01-26",
+   "fim": "2027-03-08",
+   "prova": "16/05/2027 (data provável)",
+   "provaData": "2027-05-16",
+   "vagas": "2.650 vagas",
+   "sal": "R$ 6.749,10",
+   "salN": 6749.1,
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/22/concurso-seedf-tem-edital-publicado-para-10-604-vagas/",
    "linkTxt": "Matéria com detalhes do edital",
-   "publicado": "2026-12-21",
-   "h": "38bca82305"
+   "publicado": "2026-12-22",
+   "h": "ead1679511"
   }
  ],
  "historico": [
