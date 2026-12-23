@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-22T16:17:49+00:00",
+ "atualizado": "2026-12-23T16:05:11+00:00",
  "coleta": {
-  "quando": "2026-12-22T16:17:49+00:00",
+  "quando": "2026-12-23T16:05:11+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 3
+  "novos": 2
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "c1222ea2e7",
+   "h": "e712b3ee2d",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -636,7 +636,7 @@
    "banca": "Cebraspe",
    "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "0b712214fc",
+   "h": "decad0c9cf",
    "id": "auto-627af7c7",
    "ini": "2026-12-28",
    "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
@@ -784,8 +784,8 @@
     {
      "campo": "vagas",
      "de": "723 vagas",
-     "para": "10.604 vagas",
-     "em": "2026-12-22"
+     "em": "2026-12-22",
+     "para": "10.604 vagas"
     }
    ]
   },
@@ -896,38 +896,38 @@
     {
      "campo": "vagas",
      "de": "723 vagas",
-     "para": "10.604 vagas",
-     "em": "2026-12-22"
+     "em": "2026-12-22",
+     "para": "10.604 vagas"
     }
    ]
   },
   {
-   "id": "auto-065324ba",
-   "auto": true,
-   "titulo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
-   "org": "SEEDF",
-   "cargo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
-   "esfera": "Distrito Federal",
-   "nivel": [
-    "superior"
-   ],
    "area": [
     "TI",
     "Jurídica",
     "Contabilidade"
    ],
+   "auto": true,
    "banca": "Quadrix",
-   "ini": "2027-01-26",
+   "cargo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
+   "esfera": "Distrito Federal",
    "fim": "2027-03-08",
-   "prova": "16/05/2027 (data provável)",
-   "provaData": "2027-05-16",
-   "vagas": "2.650 vagas",
-   "sal": "R$ 6.749,10",
-   "salN": 6749.1,
+   "h": "d153f34a8e",
+   "id": "auto-065324ba",
+   "ini": "2027-01-26",
    "link": "https://concursosnobrasil.com/concursos/df/2026/12/22/concurso-seedf-tem-edital-publicado-para-10-604-vagas/",
    "linkTxt": "Matéria com detalhes do edital",
+   "nivel": [
+    "superior"
+   ],
+   "org": "SEEDF",
+   "prova": "16/05/2027 (data provável)",
+   "provaData": "2027-05-16",
    "publicado": "2026-12-22",
-   "h": "ead1679511"
+   "sal": "R$ 6.749,10",
+   "salN": 6749.1,
+   "titulo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
+   "vagas": "2.650 vagas"
   }
  ],
  "historico": [

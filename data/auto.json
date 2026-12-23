@@ -88,7 +88,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "c1222ea2e7",
+  "h": "e712b3ee2d",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -138,7 +138,7 @@
   "banca": "Cebraspe",
   "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "0b712214fc",
+  "h": "decad0c9cf",
   "id": "auto-627af7c7",
   "ini": "2026-12-28",
   "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
@@ -155,6 +155,10 @@
   "taxa": "R$ 160,00",
   "titulo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
   "vagas": "50 vagas"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/22/processo-seletivo-agencia-peixe-vivo-inscricoes-para-42-vagas/": {
+  "ignorado": true,
+  "publicado": "2026-12-22"
  },
  "https://concursosnobrasil.com/concursos/df/2026/11/10/ancine-abre-cadastro-reserva-para-estagio-de-nivel-superior/": {
   "ignorado": true,
@@ -425,7 +429,7 @@
   "cargo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-03-08",
-  "h": "ead1679511",
+  "h": "d153f34a8e",
   "id": "auto-065324ba",
   "ini": "2027-01-26",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/22/concurso-seedf-tem-edital-publicado-para-10-604-vagas/",
