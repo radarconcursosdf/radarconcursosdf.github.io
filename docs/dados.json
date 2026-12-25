@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-24T15:59:34+00:00",
+ "atualizado": "2026-12-25T16:03:43+00:00",
  "coleta": {
-  "quando": "2026-12-24T15:59:34+00:00",
+  "quando": "2026-12-25T16:03:43+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "8144b7922b",
+   "h": "9e0a4ae469",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -636,7 +636,7 @@
    "banca": "Cebraspe",
    "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "2ca73f5a27",
+   "h": "86995971e0",
    "id": "auto-627af7c7",
    "ini": "2026-12-28",
    "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
@@ -1025,6 +1025,20 @@
    "sal": "R$ 4,2 mil",
    "nota": "Exigia ensino médio.",
    "link": "https://concursosnobrasil.com/concurso/concurso-pcdf/"
+  },
+  {
+   "id": "auto-5c21d347",
+   "k": [
+    "igesdf"
+   ],
+   "org": "IGESDF",
+   "ano": 2026,
+   "cargo": "IGESDF publica três editais de processo seletivo",
+   "vagas": "10.604 vagas",
+   "sal": "R$ 1.621,00",
+   "ini": "2026-12-15",
+   "fim": "2026-12-24",
+   "link": "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/"
   },
   {
    "id": "sarah",
