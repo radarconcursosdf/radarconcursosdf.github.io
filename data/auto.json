@@ -88,7 +88,7 @@
   "banca": "Quadrix",
   "cargo": "Concurso COFEN: edital e inscrição",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "37c3edb116",
+  "h": "b6cbc832f4",
   "id": "auto-6a5d21b1",
   "ini": "2026-11-26",
   "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -138,7 +138,7 @@
   "banca": "Cebraspe",
   "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
   "esfera": "Nacional, com vagas em Brasília",
-  "h": "c9c18c7e32",
+  "h": "ce3c98cb67",
   "id": "auto-627af7c7",
   "ini": "2026-12-28",
   "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
@@ -163,6 +163,29 @@
  "https://concursosnobrasil.com/concursos/2026/12/30/concurso-ibge-2027-planejamento-indica-novo-edital-de-efetivos/": {
   "ignorado": true,
   "publicado": "2026-12-30"
+ },
+ "https://concursosnobrasil.com/concursos/2026/12/31/concurso-dpu-defensoria-divulga-edital-com-14-vagas/": {
+  "area": [
+   "Jurídica"
+  ],
+  "auto": true,
+  "banca": "Cebraspe",
+  "cargo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
+  "esfera": "Nacional, com vagas em Brasília",
+  "h": "dfeb2256ee",
+  "id": "auto-55796e36",
+  "link": "https://concursosnobrasil.com/concursos/2026/12/31/concurso-dpu-defensoria-divulga-edital-com-14-vagas/",
+  "linkTxt": "Matéria com detalhes do edital",
+  "nivel": [
+   "superior"
+  ],
+  "org": "DPU: Defensoria",
+  "prova": "14/03/2027 (data provável)",
+  "provaData": "2027-03-14",
+  "publicado": "2026-12-31",
+  "taxa": "R$ 300,00",
+  "titulo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
+  "vagas": "14 vagas"
  },
  "https://concursosnobrasil.com/concursos/df/2026/11/10/ancine-abre-cadastro-reserva-para-estagio-de-nivel-superior/": {
   "ignorado": true,
@@ -204,7 +227,7 @@
   "cargo": "Concurso CONFEF: edital publicado com 1.000 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-01-11",
-  "h": "c4775db39f",
+  "h": "c6d8096491",
   "id": "auto-04deef32",
   "ini": "2026-12-02",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/01/concurso-confef-df-edital-publicado-com-1-000-vagas/",
@@ -276,7 +299,7 @@
   "auto": true,
   "cargo": "IGESDF (DF) abre inscrições em processo seletivo",
   "esfera": "Distrito Federal",
-  "h": "eab01cf7ce",
+  "h": "a22a426949",
   "id": "auto-62f24e87",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/14/igesdf-df-abre-inscricoes-em-processo-seletivo/",
   "linkTxt": "Matéria com detalhes do edital",
@@ -290,7 +313,7 @@
   "sal": "R$ 1.644,41",
   "salN": 1644.41,
   "titulo": "IGESDF (DF) abre inscrições em processo seletivo",
-  "vagas": "10.604 vagas"
+  "vagas": "14 vagas"
  },
  "https://concursosnobrasil.com/concursos/df/2026/12/15/igesdf-publica-tres-editais-de-processo-seletivo/": {
   "area": [
@@ -328,7 +351,7 @@
   "cargo": "Concurso SES DF: Secretaria divulga edital com 2.379 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-03-09",
-  "h": "240569a87a",
+  "h": "59881a1811",
   "id": "auto-3eb30859",
   "ini": "2027-02-17",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/16/concurso-ses-df-secretaria-divulga-edital-com-2-379-vagas/",
@@ -354,7 +377,7 @@
   "cargo": "AgSUS divulga processo seletivo com 500 vagas + CR",
   "esfera": "Distrito Federal",
   "fim": "2027-01-04",
-  "h": "88b37c2ab6",
+  "h": "1c77953b0e",
   "id": "auto-be9f95b6",
   "ini": "2026-12-15",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/18/agsus-divulga-processo-seletivo-com-500-vagas-cr/",
@@ -378,7 +401,7 @@
   "cargo": "Concurso SEEC DF: órgão publica edital com 723 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-02-05",
-  "h": "3c82fee493",
+  "h": "f05b74d18e",
   "id": "auto-4cadb9c7",
   "ini": "2027-01-14",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
@@ -433,7 +456,7 @@
   "cargo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
   "esfera": "Distrito Federal",
   "fim": "2027-03-08",
-  "h": "e95ac62087",
+  "h": "ad0211cad9",
   "id": "auto-065324ba",
   "ini": "2027-01-26",
   "link": "https://concursosnobrasil.com/concursos/df/2026/12/22/concurso-seedf-tem-edital-publicado-para-10-604-vagas/",
