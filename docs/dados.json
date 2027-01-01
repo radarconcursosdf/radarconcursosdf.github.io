@@ -1,7 +1,7 @@
 {
- "atualizado": "2026-12-31T16:51:20+00:00",
+ "atualizado": "2027-01-01T16:58:37+00:00",
  "coleta": {
-  "quando": "2026-12-31T16:51:20+00:00",
+  "quando": "2027-01-01T16:58:37+00:00",
   "fontes": [
    {
     "url": "https://concursosnobrasil.com/concursos/df/",
@@ -16,7 +16,7 @@
     "ok": true
    }
   ],
-  "novos": 3
+  "novos": 2
  },
  "concursos": [
   {
@@ -610,7 +610,7 @@
    "banca": "Quadrix",
    "cargo": "Concurso COFEN: edital e inscrição",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "b6cbc832f4",
+   "h": "1355a142bf",
    "id": "auto-6a5d21b1",
    "ini": "2026-11-26",
    "link": "https://concursosnobrasil.com/concursos/2026/11/25/concurso-cofen-anuncia-edital-veja-o-prazo-de-inscricao/",
@@ -636,7 +636,7 @@
    "banca": "Cebraspe",
    "cargo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
    "esfera": "Nacional, com vagas em Brasília",
-   "h": "ce3c98cb67",
+   "h": "5c7f4ccd0d",
    "id": "auto-627af7c7",
    "ini": "2026-12-28",
    "link": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
@@ -653,6 +653,29 @@
    "taxa": "R$ 160,00",
    "titulo": "Concurso ANPD tem edital publicado: 50 vagas abertas",
    "vagas": "50 vagas"
+  },
+  {
+   "area": [
+    "Jurídica"
+   ],
+   "auto": true,
+   "banca": "Cebraspe",
+   "cargo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
+   "esfera": "Nacional, com vagas em Brasília",
+   "h": "95e47d7979",
+   "id": "auto-55796e36",
+   "link": "https://concursosnobrasil.com/concursos/2026/12/31/concurso-dpu-defensoria-divulga-edital-com-14-vagas/",
+   "linkTxt": "Matéria com detalhes do edital",
+   "nivel": [
+    "superior"
+   ],
+   "org": "DPU: Defensoria",
+   "prova": "14/03/2027 (data provável)",
+   "provaData": "2027-03-14",
+   "publicado": "2026-12-31",
+   "taxa": "R$ 300,00",
+   "titulo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
+   "vagas": "14 vagas"
   },
   {
    "area": [
@@ -920,29 +943,6 @@
    "salN": 6749.1,
    "titulo": "Concurso SEEDF tem edital publicado para 10.604 vagas",
    "vagas": "2.650 vagas"
-  },
-  {
-   "id": "auto-55796e36",
-   "auto": true,
-   "titulo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
-   "org": "DPU: Defensoria",
-   "cargo": "Concurso DPU: Defensoria divulga edital com 14 vagas",
-   "esfera": "Nacional, com vagas em Brasília",
-   "nivel": [
-    "superior"
-   ],
-   "area": [
-    "Jurídica"
-   ],
-   "banca": "Cebraspe",
-   "prova": "14/03/2027 (data provável)",
-   "provaData": "2027-03-14",
-   "vagas": "14 vagas",
-   "taxa": "R$ 300,00",
-   "link": "https://concursosnobrasil.com/concursos/2026/12/31/concurso-dpu-defensoria-divulga-edital-com-14-vagas/",
-   "linkTxt": "Matéria com detalhes do edital",
-   "publicado": "2026-12-31",
-   "h": "dfeb2256ee"
   }
  ],
  "historico": [
